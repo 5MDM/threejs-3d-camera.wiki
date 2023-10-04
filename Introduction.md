@@ -12,5 +12,5 @@ ControlCamera is a class that makes a camera that you can look around in first p
 documentation: https://5mdm.github.io/threejs-3d-camera/ControlCamera.html
 
 ### MovementCamera
-MovementCamera, which extends ControlCamera, adds movement capability to ControlCamera. This allows you to move and look around like an actual player. However, MovementCamera does not have collision detection. To add collision detection, you can make a class that extends MovementCamera that overrides the movement functions to detect collision before moving
+MovementCamera, which extends ControlCamera, adds movement capability to ControlCamera. This allows you to move and look around like an actual player. However, MovementCamera does not have collision detection. To add collision detection, you can make a class that extends MovementCamera that overrides the movement functions to detect collision before moving.
 documentation: https://5mdm.github.io/threejs-3d-camera/MovementCamera.html
