@@ -1,6 +1,7 @@
 # Introduction
 ## About
-@5mdm/threejs-3d-camera is a package I made to use in games. It's made for [threejs](https://threejs.org/docs/index.html#manual/en/introduction/Installation), which is a 3d javascript library for making 3d things. This package contains two classes: ControlCamera and MovementCamera
+@5mdm/threejs-3d-camera is a package I made to use in games. It's made for [threejs](https://threejs.org/docs/index.html#manual/en/introduction/Installation), which is a 3d javascript library for making 3d things. This package contains two classes: ControlCamera and MovementCamera.
+There is a jsdoc file with the documentation of all the properties of the class, but I currently can't get Github pages to work (Oct 3). So you'll need to download [these files](https://github.com/5MDM/threejs-3d-camera/tree/main/out) and view it using something like [Vitejs](https://vitejs.dev/). Feel free to make changes to this repo
 
 ## Getting Started
 Before you use this, you should know how to code in Javascript and be able to use threejs. It shouldn't be too hard to learn threejs to make a game or just a scene
