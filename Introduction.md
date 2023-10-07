@@ -16,4 +16,4 @@ MovementCamera, which extends ControlCamera, adds movement capability to Control
 documentation: https://5mdm.github.io/threejs-3d-camera/MovementCamera.html
 
 ## Guide
-(This page is still in development)
+https://github.com/5MDM/threejs-3d-camera/wiki/Guide
