@@ -33,7 +33,7 @@ CSS file in the `<head>` element of the HTML file from before:
 </head>
 ```
 
-After that, create a file named "styles.css" at the same folder as your HTML file so that the 
+After that, create a file named "style.css" at the same folder as your HTML file so that the 
 HTML file can get the styles from it. If you want a different name for the file or a different 
 location for it, make sure to put that path into the "href" attribute of the `<link>` element.  
 
